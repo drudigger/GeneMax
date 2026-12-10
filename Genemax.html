@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trips Genetic Matrix - Full Suite</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        matrixBg: '#030712', neonCyan: '#00f3ff', neonGreen: '#00ff66',
+                        neonPink: '#ff007f', neonGold: '#ffb700', neonPurple: '#a855f7'
+                    },
+                    fontFamily: { orbitron: ['Orbitron', 'sans-serif'], rajdhani: ['Rajdhani', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { 
+            background-color: #030712;
+            color: #e2e8f0;
+            font-family: 'Rajdhani', sans-serif;
+            /* Repeating checkerboard logo background with subtle transparency */
+            background-image: 
+                url('https://triptoeseed.co/wp-content/uploads/2026/10/sticker_no_white.webp'),
+                radial-gradient(circle at 15% 15%, rgba(0, 243, 255, 0.03) 0%, transparent 40%),
+                radial-gradient(circle at 85% 85%, rgba(0, 255, 102, 0.03) 0%, transparent 40%),
+                linear-gradient(to right, rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+            background-size: 180px 180px, 100% 100%, 100% 100%, 30px 30px, 30px 30px;
+            background-position: 0 0, 0 0, 0 0, 0 0, 0 0;
+            background-repeat: repeat, no-repeat, no-repeat, repeat, repeat;
+            background-blend-mode: overlay;
+        }
+        .glass-panel { background: rgba(10, 20, 32, 0.92); backdrop-filter: blur(12px); border: 1px solid rgba(0, 243, 255, 0.2); }
+        .glass-card { background: rgba(15, 28, 44, 0.88); backdrop-filter: blur(8px); border: 1px solid rgba(0, 255, 204, 0.15); transition: all 0.3s; }
+        .glass-card:hover { transform: translateY(-4px); border-color: rgba(0, 243, 255, 0.6); box-shadow: 0 0 20px rgba(0, 243, 255, 0.25); }
+        .tree-viewport { cursor: grab; user-select: none; overflow: auto; position: relative; }
+        .tree-viewport:active { cursor: grabbing; }
+        .tree-node-box { transition: transform 0.2s ease, border-color 0.2s ease; cursor: pointer; }
+        .tree-node-box:hover { transform: scale(1.05); z-index: 30; border-color: #00f3ff !important; box-shadow: 0 0 15px rgba(0,243,255,0.4); }
+        ::-webkit-scrollbar { width: 8px; height: 8px; }
+        ::-webkit-scrollbar-track { background: #030712; }
+        ::-webkit-scrollbar-thumb { background: #00f3ff44; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #00f3ffaa; }
+    </style>
+</head>
+<body class="min-h-screen p-3 md:p-6 text-slate-200">
+
+    <!-- Header -->
+    <header class="max-w-7xl mx-auto mb-6 glass-panel rounded-2xl p-4 md:p-6 flex flex-col md:flex-row justify-between items-center gap-4 border-b-2 border-neonCyan">
+        <div class="flex items-center gap-3">
+            <div class="p-3 bg-cyan-950/60 rounded-xl border border-neonCyan/40 text-neonCyan text-2xl animate-pulse">
+                <i class="fa-solid fa-dna"></i>
+            </div>
+            <div>
+                <h1 class="font-orbitron font-extrabold text-2xl md:text-3xl text-transparent bg-clip-text bg-gradient-to-r from-neonCyan via-white to-neonGreen tracking-wider">Trips GENETIC MATRIX</h1>
+                <p class="text-xs md:text-sm text-cyan-400/80 font-medium tracking-widest">ADVANCED STRAIN ARCHIVE & LINEAGE VIEWER</p>
+            </div>
+        </div>
+        <a href="https://triptoeseed.co" target="_blank" class="px-3.5 py-2 rounded-xl bg-slate-900/90 border border-cyan-500/30 hover:border-neonCyan text-cyan-300 font-orbitron text-xs flex items-center gap-2">
+            <i class="fa-solid fa-globe text-neonCyan"></i> Triptoe Seed Co
+        </a>
+    </header>
+
+    <!-- Advanced Filtering & Sliders Toolbar -->
+    <section class="max-w-7xl mx-auto mb-6 glass-panel rounded-2xl p-5 flex flex-col gap-4">
+        <div class="flex flex-col md:flex-row gap-4 items-center justify-between">
+            <div class="relative w-full md:w-96">
+                <i class="fa-solid fa-magnifying-glass absolute left-4 top-3.5 text-cyan-400"></i>
+                <input type="text" id="searchInput" placeholder="Search strains, flavors, breeders..." 
+                    class="w-full bg-slate-950/80 border border-cyan-500/30 rounded-xl pl-11 pr-4 py-2.5 text-sm text-white focus:outline-none focus:border-neonCyan transition-all font-rajdhani"
+                    oninput="filterStrains()">
+            </div>
+            <div class="flex flex-wrap gap-3 w-full md:w-auto items-center">
+                <select id="breederFilter" onchange="filterStrains()" class="bg-slate-950/80 border border-cyan-500/30 rounded-xl px-4 py-2.5 text-sm text-cyan-300 focus:outline-none focus:border-neonCyan font-rajdhani">
+                    <option value="">All Breeders</option>
+                </select>
+                <select id="dominanceFilter" onchange="filterStrains()" class="bg-slate-950/80 border border-cyan-500/30 rounded-xl px-4 py-2.5 text-sm text-cyan-300 focus:outline-none focus:border-neonCyan font-rajdhani">
+                    <option value="">All Dominance Types</option>
+                </select>
+                <button onclick="resetFilters()" class="px-4 py-2.5 rounded-xl bg-slate-900 border border-pink-500/40 text-pink-400 hover:bg-pink-950/40 font-orbitron text-xs transition-all flex items-center gap-2">
+                    <i class="fa-solid fa-rotate-right"></i> Reset Filters
+                </button>
+            </div>
+        </div>
+
+        <!-- Sliders Sub-Bar -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-3 border-t border-cyan-900/40 text-xs">
+            <div class="flex flex-col gap-1">
+                <div class="flex justify-between text-cyan-300 font-orbitron">
+                    <span>Min THC: <strong id="thcVal" class="text-white">0%</strong></span>
+                </div>
+                <input type="range" id="thcSlider" min="0" max="30" value="0" step="1" class="accent-neonCyan cursor-pointer" oninput="filterStrains()">
+            </div>
+            <div class="flex flex-col gap-1">
+                <div class="flex justify-between text-cyan-300 font-orbitron">
+                    <span>Min Yield: <strong id="yieldVal" class="text-white">0g</strong></span>
+                </div>
+                <input type="range" id="yieldSlider" min="0" max="700" value="0" step="25" class="accent-neonGreen cursor-pointer" oninput="filterStrains()">
+            </div>
+            <div class="flex flex-col gap-1">
+                <div class="flex justify-between text-cyan-300 font-orbitron">
+                    <span>Max Flower Time: <strong id="timeVal" class="text-white">Any</strong></span>
+                </div>
+                <input type="range" id="timeSlider" min="0" max="14" value="0" step="1" class="accent-neonPink cursor-pointer" oninput="filterStrains()">
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Strain Grid -->
+    <main class="max-w-7xl mx-auto">
+        <div id="loadingIndicator" class="text-center py-20 font-orbitron text-neonCyan text-lg animate-pulse">
+            <i class="fa-solid fa-circle-notch fa-spin mr-2"></i> LOADING STRAIN DATABASE...
+        </div>
+        <div id="matrixGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </main>
+
+    <!-- Advanced Strain Modal & Info Panel -->
+    <div id="detailModal" class="fixed inset-0 bg-slate-950/90 backdrop-blur-md hidden z-50 flex items-center justify-center p-2 md:p-6">
+        <div class="glass-panel w-full max-w-6xl rounded-3xl p-6 relative border-2 border-neonCyan max-h-[95vh] flex flex-col shadow-2xl overflow-hidden">
+            <button onclick="closeModal()" class="absolute top-4 right-4 text-cyan-400 hover:text-white text-2xl w-10 h-10 rounded-full bg-slate-900 border border-cyan-500/30 flex items-center justify-center z-50 transition-all hover:scale-110">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            
+            <div id="modalHeader" class="mb-4 pr-12"></div>
+            
+            <!-- Modal Scrollable Body -->
+            <div class="flex-1 overflow-y-auto pr-2 space-y-6 flex flex-col">
+                
+                <!-- Advanced Info Panel Container -->
+                <div id="advancedInfoPanel" class="grid grid-cols-1 lg:grid-cols-3 gap-4 bg-slate-950/60 p-5 rounded-2xl border border-cyan-900/50"></div>
+
+                <!-- Lineage Tree Section & Controls -->
+                <div class="flex-1 flex flex-col min-h-0 relative">
+                    <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-3 mb-2">
+                        <h3 class="font-orbitron font-bold text-sm text-cyan-300 flex items-center gap-2">
+                            <i class="fa-solid fa-project-diagram text-neonCyan"></i> MULTI-GENERATIONAL GENETIC LINEAGE
+                        </h3>
+                        
+                        <!-- Tree Toolbar & Toggles -->
+                        <div class="flex flex-wrap items-center gap-2 text-xs font-orbitron">
+                            <label class="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-900 border border-cyan-500/30 cursor-pointer text-cyan-300 hover:border-neonCyan">
+                                <input type="checkbox" id="toggleChildren" onchange="renderRelationalTree(currentActiveStrainId)" class="accent-neonCyan"> Show Children
+                            </label>
+                            <label class="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-900 border border-cyan-500/30 cursor-pointer text-cyan-300 hover:border-neonCyan">
+                                <input type="checkbox" id="toggleSiblings" onchange="renderRelationalTree(currentActiveStrainId)" class="accent-neonCyan"> Show Siblings
+                            </label>
+                            <label class="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-900 border border-cyan-500/30 cursor-pointer text-cyan-300 hover:border-neonCyan">
+                                <input type="checkbox" id="toggleCousins" onchange="renderRelationalTree(currentActiveStrainId)" class="accent-neonCyan"> Show Cousins
+                            </label>
+                            
+                            <div class="flex items-center gap-1 ml-2 bg-slate-900 border border-cyan-500/30 rounded-lg p-1">
+                                <button onclick="zoomTree(0.1)" class="w-7 h-7 rounded bg-slate-800 text-cyan-300 hover:text-white flex items-center justify-center" title="Zoom In"><i class="fa-solid fa-plus"></i></button>
+                                <button onclick="zoomTree(-0.1)" class="w-7 h-7 rounded bg-slate-800 text-cyan-300 hover:text-white flex items-center justify-center" title="Zoom Out"><i class="fa-solid fa-minus"></i></button>
+                                <button onclick="resetTreeViewport()" class="px-2.5 h-7 rounded bg-cyan-950 text-cyan-300 hover:text-white flex items-center justify-center" title="Reset View">Reset</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="treeViewport" class="tree-viewport flex-1 bg-slate-950/95 rounded-2xl border border-cyan-900/60 min-h-[420px]">
+                        <div id="treeCanvas" class="relative origin-top-left p-12 min-w-max min-h-max transition-transform duration-100">
+                            <svg id="treeSvgLines" class="absolute inset-0 w-full h-full pointer-events-none z-0 overflow-visible"></svg>
+                            <div id="treeHierarchyContainer" class="relative z-10 flex flex-col items-center gap-16 py-8"></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let strainDatabase = {};
+        let currentActiveStrainId = null;
+        let currentZoom = 1.0;
+        let isPanning = false, startPanX = 0, startPanY = 0, scrollLeftStart = 0, scrollTopStart = 0;
+
+        // Fetch local strains.json file on load
+        window.addEventListener('DOMContentLoaded', async () => {
+            try {
+                //local 
+                // const response = await fetch('strains.json');
+                // Live:
+                const response = await fetch('https://triptoeseed.co/wp-content/uploads/2026/10/strains.json');
+                if (!response.ok) throw new Error('Failed to load strains.json');
+                strainDatabase = await response.json();
+                document.getElementById('loadingIndicator').style.display = 'none';
+                populateFilters();
+                renderMatrixGrid(strainDatabase);
+                initPanAndZoom();
+            } catch (error) {
+                console.error(error);
+                document.getElementById('loadingIndicator').innerHTML = `<span class="text-pink-500"><i class="fa-solid fa-triangle-exclamation"></i> Error loading local strains.json. Make sure you are running a local web server (e.g., VS Code Live Server or python -m http.server).</span>`;
+            }
+        });
+
+        function populateFilters() {
+            const breeders = new Set();
+            const dominances = new Set();
+
+            Object.values(strainDatabase).forEach(strain => {
+                if (strain.breeder) breeders.add(strain.breeder);
+                if (strain.dominance) dominances.add(strain.dominance);
+            });
+
+            const breederSelect = document.getElementById('breederFilter');
+            breeders.forEach(b => {
+                const opt = document.createElement('option');
+                opt.value = b;
+                opt.textContent = b;
+                breederSelect.appendChild(opt);
+            });
+
+            const dominanceSelect = document.getElementById('dominanceFilter');
+            dominances.forEach(d => {
+                const opt = document.createElement('option');
+                opt.value = d;
+                opt.textContent = d;
+                dominanceSelect.appendChild(opt);
+            });
+        }
+
+        function resetFilters() {
+            document.getElementById('searchInput').value = '';
+            document.getElementById('breederFilter').value = '';
+            document.getElementById('dominanceFilter').value = '';
+            document.getElementById('thcSlider').value = 0;
+            document.getElementById('yieldSlider').value = 0;
+            document.getElementById('timeSlider').value = 0;
+            filterStrains();
+        }
+
+        function filterStrains() {
+            const query = document.getElementById('searchInput').value.toLowerCase();
+            const selectedBreeder = document.getElementById('breederFilter').value;
+            const selectedDominance = document.getElementById('dominanceFilter').value;
+            
+            const minThc = parseFloat(document.getElementById('thcSlider').value) || 0;
+            const minYield = parseFloat(document.getElementById('yieldSlider').value) || 0;
+            const maxTime = parseInt(document.getElementById('timeSlider').value) || 0;
+
+            document.getElementById('thcVal').textContent = minThc + '%+';
+            document.getElementById('yieldVal').textContent = minYield + 'g+';
+            document.getElementById('timeVal').textContent = maxTime === 0 ? 'Any' : maxTime + ' Weeks';
+
+            const filtered = {};
+            Object.entries(strainDatabase).forEach(([id, strain]) => {
+                const matchesSearch = !query || 
+                    strain.name.toLowerCase().includes(query) ||
+                    (strain.description && strain.description.toLowerCase().includes(query)) ||
+                    (strain.breeder && strain.breeder.toLowerCase().includes(query)) ||
+                    (strain.flavors && strain.flavors.some(f => f.toLowerCase().includes(query)));
+
+                const matchesBreeder = !selectedBreeder || strain.breeder === selectedBreeder;
+                const matchesDominance = !selectedDominance || strain.dominance === selectedDominance;
+
+                const strainThc = parseFloat(strain.thc) || 0;
+                const matchesThc = strainThc >= minThc;
+
+                const strainYield = parseFloat(strain.yield) || 0;
+                const matchesYield = strainYield >= minYield;
+
+                const strainTime = parseInt(strain.growthTime) || 0;
+                const matchesTime = maxTime === 0 || (strainTime > 0 && strainTime <= maxTime);
+
+                if (matchesSearch && matchesBreeder && matchesDominance && matchesThc && matchesYield && matchesTime) {
+                    filtered[id] = strain;
+                }
+            });
+
+            renderMatrixGrid(filtered);
+        }
+
+        function renderMatrixGrid(data) {
+            const grid = document.getElementById('matrixGrid');
+            grid.innerHTML = '';
+
+            const entries = Object.entries(data);
+            if (entries.length === 0) {
+                grid.innerHTML = `<div class="col-span-full text-center py-16 text-gray-400 font-orbitron">No matching strains found.</div>`;
+                return;
+            }
+
+            entries.forEach(([id, strain]) => {
+                const card = document.createElement('div');
+                card.className = "glass-card rounded-2xl p-5 cursor-pointer flex flex-col justify-between";
+                card.onclick = () => openModal(id);
+
+                const flavorsHtml = strain.flavors && strain.flavors.length > 0 
+                    ? strain.flavors.map(f => `<span class="px-2 py-0.5 rounded-full bg-cyan-950/60 border border-cyan-500/30 text-cyan-300 text-[10px]">${f}</span>`).join('') 
+                    : '';
+
+                card.innerHTML = `
+                    <div>
+                        <div class="flex justify-between items-start gap-2">
+                            <span class="px-2 py-0.5 rounded bg-amber-950/80 border border-amber-500/40 text-amber-300 text-[10px] font-orbitron">${strain.breeder || 'Triptoe Seed Co'}</span>
+                            <span class="text-xs font-orbitron text-cyan-400">THC: ${strain.thc || '??'}%</span>
+                        </div>
+                        <h3 class="font-orbitron font-bold text-lg text-white mt-2">${strain.name}</h3>
+                        <p class="text-xs text-cyan-200/70 mt-1 font-medium">${strain.dominance || 'Hybrid'}</p>
+                        <p class="text-xs text-gray-400 mt-2 line-clamp-2">${strain.description || 'Proprietary genetic line.'}</p>
+                        <div class="flex flex-wrap gap-1 mt-3">${flavorsHtml}</div>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-cyan-900/40 flex justify-between items-center text-xs font-orbitron">
+                        <span class="text-gray-400">Yield: ${strain.yield || '??'}g</span>
+                        <span class="text-neonGreen hover:underline">VIEW ADVANCED PANEL <i class="fa-solid fa-arrow-right ml-1"></i></span>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        function openModal(strainId) {
+            let targetId = strainId;
+            if (!strainDatabase[targetId]) {
+                const found = Object.entries(strainDatabase).find(([k, v]) => v.name.toLowerCase() === strainId.toLowerCase());
+                if (found) targetId = found[0];
+                else return;
+            }
+
+            currentActiveStrainId = targetId;
+            const strain = strainDatabase[targetId];
+
+            document.getElementById('modalHeader').innerHTML = `
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-2">
+                    <div>
+                        <span class="px-2.5 py-1 rounded bg-amber-950/80 border border-amber-500/40 text-amber-300 text-xs font-orbitron">${strain.breeder || 'Triptoe Seed Co'}</span>
+                        <h2 class="font-orbitron text-2xl md:text-3xl font-extrabold text-white mt-1">${strain.name}</h2>
+                    </div>
+                    ${strain.productUrl && !strain.productUrl.startsWith('#') ? `<a href="${strain.productUrl}" target="_blank" class="px-4 py-2 rounded-xl bg-cyan-950 border border-neonCyan text-neonCyan font-orbitron text-xs hover:bg-cyan-900 transition-all flex items-center gap-2 self-start"><i class="fa-solid fa-store"></i> View Product Page</a>` : ''}
+                </div>
+            `;
+
+            // Advanced Info Panel Population
+            const infoPanel = document.getElementById('advancedInfoPanel');
+            infoPanel.innerHTML = `
+                <div class="space-y-2">
+                    <h4 class="font-orbitron font-bold text-xs text-neonCyan uppercase tracking-wider"><i class="fa-solid fa-chart-pie mr-1"></i> Profile & Cannabinoids</h4>
+                    <ul class="text-xs space-y-1 text-slate-300">
+                        <li><strong class="text-white">Dominance:</strong> ${strain.dominance || 'Hybrid'}</li>
+                        <li><strong class="text-white">THC:</strong> ${strain.thc || '??'}% | <strong class="text-white">CBD:</strong> ${strain.cbd || '??'}% | <strong class="text-white">CBG:</strong> ${strain.cbg || '??'}%</li>
+                        <li><strong class="text-white">Growth Time:</strong> ${strain.growthTime ? strain.growthTime + ' Weeks' : 'Not specified'}</li>
+                        <li><strong class="text-white">Yield:</strong> ${strain.yield ? strain.yield + ' g/sqm' : 'Not specified'}</li>
+                    </ul>
+                </div>
+                <div class="space-y-2">
+                    <h4 class="font-orbitron font-bold text-xs text-neonGreen uppercase tracking-wider"><i class="fa-solid fa-seedling mr-1"></i> Breeder & Origin</h4>
+                    <ul class="text-xs space-y-1 text-slate-300">
+                        <li><strong class="text-white">Breeder:</strong> ${strain.breeder || 'Unknown'}</li>
+                        <li><strong class="text-white">Origin:</strong> ${strain.breederOrigin || 'Unknown'}</li>
+                        <li><strong class="text-white">Website:</strong> <a href="${strain.breederWebsite || 'Unknown'}" target="_blank" class="text-cyan-400 hover:text-cyan-300 underline">Visit Breeder Website</a></li>
+                        ${strain.breederNote ? `<li><strong class="text-white">Breeder Note:</strong> "${strain.breederNote}"</li>` : ''}
+                    </ul>
+                </div>
+                <div class="space-y-2 lg:col-span-1">
+                    <h4 class="font-orbitron font-bold text-xs text-neonPink uppercase tracking-wider"><i class="fa-solid fa-info-circle mr-1"></i> Description & Traits</h4>
+                    <p class="text-xs text-slate-300 leading-relaxed">${strain.description || 'No description available for this line.'}</p>
+                    ${strain.flavors && strain.flavors.length > 0 ? `<div class="flex flex-wrap gap-1 mt-2">${strain.flavors.map(f => `<span class="px-2 py-0.5 rounded bg-pink-950/50 border border-pink-500/30 text-pink-300 text-[10px]">${f}</span>`).join('')}</div>` : ''}
+                </div>
+            `;
+
+            document.getElementById('detailModal').classList.remove('hidden');
+            setTimeout(() => { renderRelationalTree(targetId); resetTreeViewport(); }, 50);
+        }
+
+        function closeModal() {
+            document.getElementById('detailModal').classList.add('hidden');
+        }
+
+        let nodeIdCounter = 0;
+        let nodeParentMap = [];
+
+        function renderRelationalTree(strainId) {
+            const container = document.getElementById('treeHierarchyContainer');
+            container.innerHTML = '';
+            nodeIdCounter = 0;
+            nodeParentMap = [];
+
+            const rootNodeModel = buildRelationalNode(strainId, 0, 'root');
+            const levelsMap = {};
+            collectLevels(rootNodeModel, 0, levelsMap);
+
+            const maxLevel = Math.max(...Object.keys(levelsMap).map(Number));
+
+            for (let lvl = maxLevel; lvl >= 0; lvl--) {
+                const levelRow = document.createElement('div');
+                levelRow.className = `w-full flex justify-center items-center gap-4 z-10 my-2`;
+
+                levelsMap[lvl].forEach(node => {
+                    const nodeBox = createNodeDOM(node, lvl);
+                    levelRow.appendChild(nodeBox);
+
+                    if (node.mother) nodeParentMap.push({ parentId: node.mother.id, childId: node.id, type: 'mother' });
+                    if (node.father) nodeParentMap.push({ parentId: node.father.id, childId: node.id, type: 'father' });
+                });
+                container.appendChild(levelRow);
+            }
+
+            // Optional Extended Relations Row (Children, Siblings, Cousins)
+            const showChildren = document.getElementById('toggleChildren').checked;
+            const showSiblings = document.getElementById('toggleSiblings').checked;
+            const showCousins = document.getElementById('toggleCousins').checked;
+
+            if (showChildren || showSiblings || showCousins) {
+                const extraRow = document.createElement('div');
+                extraRow.className = "w-full flex flex-wrap justify-center items-center gap-4 z-10 mt-6 pt-6 border-t border-cyan-900/50";
+                
+                if (showChildren) {
+                    const children = getChildren(strainId);
+                    children.forEach(c => extraRow.appendChild(createRelationNodeDOM(c, 'Child', 'border-neonGreen bg-green-950/70')));
+                }
+                if (showSiblings) {
+                    const siblings = getSiblings(strainId);
+                    siblings.forEach(s => extraRow.appendChild(createRelationNodeDOM(s, 'Sibling', 'border-amber-500 bg-amber-950/70')));
+                }
+                if (showCousins) {
+                    const cousins = getCousins(strainId);
+                    cousins.forEach(co => extraRow.appendChild(createRelationNodeDOM(co, 'Cousin', 'border-purple-500 bg-purple-950/70')));
+                }
+
+                if (extraRow.children.length > 0) {
+                    container.appendChild(extraRow);
+                }
+            }
+
+            setTimeout(drawConnectingLines, 60);
+        }
+
+        function buildRelationalNode(idKey, depth, role) {
+            nodeIdCounter++;
+            const uniqueNodeId = `node-${nodeIdCounter}`;
+            const rawData = strainDatabase[idKey];
+
+            if (!rawData) {
+                return { id: uniqueNodeId, key: idKey, name: idKey ? idKey.replace(/-/g, ' ').toUpperCase() : "Unknown", breeder: "Unknown", thc: "??", role, depth, mother: null, father: null };
+            }
+
+            const motherNode = rawData.parents && rawData.parents.mother ? buildRelationalNode(rawData.parents.mother, depth + 1, 'mother') : null;
+            const fatherNode = rawData.parents && rawData.parents.father ? buildRelationalNode(rawData.parents.father, depth + 1, 'father') : null;
+
+            return {
+                id: uniqueNodeId,
+                key: idKey,
+                name: rawData.name,
+                breeder: rawData.breeder || "Unknown",
+                thc: rawData.thc !== undefined ? rawData.thc : "??",
+                role, depth, mother: motherNode, father: fatherNode
+            };
+        }
+
+        function collectLevels(node, level, levelsMap) {
+            if (!node) return;
+            if (!levelsMap[level]) levelsMap[level] = [];
+            levelsMap[level].push(node);
+            collectLevels(node.mother, level + 1, levelsMap);
+            collectLevels(node.father, level + 1, levelsMap);
+        }
+
+        function createNodeDOM(node, level) {
+            const el = document.createElement('div');
+            el.id = node.id;
+            let borderStyle = level === 0 ? "border-2 border-neonGreen bg-cyan-950" : (node.role === 'mother' ? "border-pink-500 bg-pink-950/80" : "border-blue-500 bg-blue-950/80");
+            
+            el.className = `tree-node-box p-3 rounded-2xl glass-panel ${borderStyle} text-center min-w-[180px] shrink-0`;
+            el.innerHTML = `
+                <span class="text-[9px] font-orbitron uppercase text-cyan-300">${node.role} (Gen ${level})</span>
+                <h5 class="font-orbitron font-bold text-sm text-white truncate max-w-[160px]">${node.name}</h5>
+                <span class="text-[10px] text-amber-300 font-orbitron">${node.breeder}</span>
+            `;
+            if (node.key && strainDatabase[node.key]) {
+                el.onclick = () => openModal(node.key);
+            }
+            return el;
+        }
+
+        function createRelationNodeDOM(strainObj, relationLabel, borderClass) {
+            const el = document.createElement('div');
+            el.className = `tree-node-box p-3 rounded-2xl glass-panel border ${borderClass} text-center min-w-[160px] shrink-0`;
+            el.innerHTML = `
+                <span class="text-[9px] font-orbitron uppercase text-cyan-300">${relationLabel}</span>
+                <h5 class="font-orbitron font-bold text-sm text-white truncate max-w-[160px]">${strainObj.name}</h5>
+                <span class="text-[10px] text-amber-300 font-orbitron">${strainObj.breeder || 'Triptoe'}</span>
+            `;
+            el.onclick = () => openModal(strainObj.id);
+            return el;
+        }
+
+        function getChildren(strainId) {
+            const children = [];
+            Object.entries(strainDatabase).forEach(([id, s]) => {
+                if (s.parents && (s.parents.mother === strainId || s.parents.father === strainId)) {
+                    children.push({ id, ...s });
+                }
+            });
+            return children;
+        }
+
+        function getSiblings(strainId) {
+            const target = strainDatabase[strainId];
+            if (!target || !target.parents) return [];
+            const m = target.parents.mother;
+            const f = target.parents.father;
+            const siblings = [];
+            Object.entries(strainDatabase).forEach(([id, s]) => {
+                if (id !== strainId && s.parents && (s.parents.mother === m || s.parents.father === f)) {
+                    siblings.push({ id, ...s });
+                }
+            });
+            return siblings;
+        }
+
+        function getCousins(strainId) {
+            const target = strainDatabase[strainId];
+            if (!target || !target.parents) return [];
+            const grandParents = new Set();
+            const mData = strainDatabase[target.parents.mother];
+            const fData = strainDatabase[target.parents.father];
+            if (mData && mData.parents) {
+                if (mData.parents.mother) grandParents.add(mData.parents.mother);
+                if (mData.parents.father) grandParents.add(mData.parents.father);
+            }
+            if (fData && fData.parents) {
+                if (fData.parents.mother) grandParents.add(fData.parents.mother);
+                if (fData.parents.father) grandParents.add(fData.parents.father);
+            }
+            if (grandParents.size === 0) return [];
+            const cousins = [];
+            Object.entries(strainDatabase).forEach(([id, s]) => {
+                if (id !== strainId && s.parents) {
+                    const sm = s.parents.mother;
+                    const sf = s.parents.father;
+                    if (grandParents.has(sm) || grandParents.has(sf)) {
+                        cousins.push({ id, ...s });
+                    }
+                }
+            });
+            return cousins;
+        }
+
+        function drawConnectingLines() {
+            const svg = document.getElementById('treeSvgLines');
+            const canvas = document.getElementById('treeCanvas');
+            if (!svg || !canvas) return;
+            svg.innerHTML = '';
+            const canvasRect = canvas.getBoundingClientRect();
+
+            nodeParentMap.forEach(conn => {
+                const parentEl = document.getElementById(conn.parentId);
+                const childEl = document.getElementById(conn.childId);
+                if (parentEl && childEl) {
+                    const pRect = parentEl.getBoundingClientRect();
+                    const cRect = childEl.getBoundingClientRect();
+                    const x1 = ((pRect.left + pRect.width / 2) - canvasRect.left) / currentZoom;
+                    const y1 = ((pRect.bottom) - canvasRect.top) / currentZoom;
+                    const x2 = ((cRect.left + cRect.width / 2) - canvasRect.left) / currentZoom;
+                    const y2 = ((cRect.top) - canvasRect.top) / currentZoom;
+
+                    const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+                    path.setAttribute('d', `M ${x1} ${y1} C ${x1} ${(y1+y2)/2}, ${x2} ${(y1+y2)/2}, ${x2} ${y2}`);
+                    path.setAttribute('class', conn.type === 'mother' ? 'stroke-pink-500' : 'stroke-cyan-400');
+                    path.setAttribute('stroke-width', '2');
+                    path.setAttribute('fill', 'none');
+                    svg.appendChild(path);
+                }
+            });
+        }
+
+        function zoomTree(delta) {
+            currentZoom = Math.max(0.5, Math.min(2.0, currentZoom + delta));
+            document.getElementById('treeCanvas').style.transform = `scale(${currentZoom})`;
+            setTimeout(drawConnectingLines, 50);
+        }
+
+        function resetTreeViewport() {
+            currentZoom = 1.0;
+            document.getElementById('treeCanvas').style.transform = `scale(1)`;
+            setTimeout(drawConnectingLines, 50);
+        }
+
+        function initPanAndZoom() {
+            const viewport = document.getElementById('treeViewport');
+            viewport.addEventListener('mousedown', (e) => {
+                if (e.target.closest('.tree-node-box')) return;
+                isPanning = true; startPanX = e.clientX; startPanY = e.clientY;
+                scrollLeftStart = viewport.scrollLeft; scrollTopStart = viewport.scrollTop;
+            });
+            window.addEventListener('mousemove', (e) => {
+                if (!isPanning) return;
+                viewport.scrollLeft = scrollLeftStart - (e.clientX - startPanX);
+                viewport.scrollTop = scrollTopStart - (e.clientY - startPanY);
+            });
+            window.addEventListener('mouseup', () => isPanning = false);
+        }
+    </script>
+</body>
+</html>

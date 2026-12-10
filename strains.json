@@ -1,0 +1,1877 @@
+{
+    "ancient-apple": {
+        "name": "Ancient Apple",
+        "thc": "??",
+        "cbd": "??",
+        "cbg": "??",
+        "growthTime": 7,
+        "yield": 550,
+        "dominance": "Indica Dominant Hybrid (70/30)",
+        "breeder": "Triptoe Seed Co",
+        "breederOrigin": "New York, USA",
+        "breederWebsite": "https://triptoeseed.co",
+        "breederNote": "Smash hit with huge trichome heads, purple phenotypes, and massive resin output.",
+        "flavors": ["Apple", "Fruity", "Gas", "Pine"],
+        "description": "This cross is a smash hit with decently sized trichome heads, extreme coverage, and moderately short stretch. Buds are medium sized and extremely dense, colors range from lime green to grape purple.",
+        "productUrl": "https://triptoeseed.co/product/ancient-apple/",
+        "parents": {
+            "mother": "ancient-lights",
+            "father": "pineapple-donor"
+        }
+    },
+    "ancient-lights": {
+        "name": "Ancient Lights",
+        "thc": 22.0,
+        "breeder": "Copa Genetics",
+        "parents": {
+            "mother": "northern-lights-2",
+            "father": "ancient-og-f2psm"
+        }
+    },
+    "northern-lights-2": {
+        "name": "Northern Lights #2",
+        "thc": 20.0,
+        "breeder": "Bodhi Genetics",
+        "parents": {
+            "mother": "nl-2-original-cut",
+            "father": "thai-landrace-p1"
+        }
+    },
+    "nl-2-original-cut": {
+        "name": "NL #2 Original Cut",
+        "breeder": "Pacific Northwest Seed Bank",
+        "parents": {
+            "mother": "afghani-ibl",
+            "father": "thai-sativa-heritage"
+        }
+    },
+    "afghani-ibl": {
+        "name": "Afghani IBL",
+        "breeder": "Heritage Landrace"
+    },
+    "thai-sativa-heritage": {
+        "name": "Thai Sativa Heritage",
+        "breeder": "Heritage Landrace"
+    },
+    "thai-landrace-p1": {
+        "name": "Thai Landrace P1",
+        "breeder": "Heritage Landrace"
+    },
+    "ancient-og-f2psm": {
+        "name": "Ancient OG F2PSM",
+        "thc": 25.0,
+        "breeder": "Copa Genetics",
+        "parents": {
+            "mother": "iran-indica-landrace",
+            "father": "snow-lotus"
+        }
+    },
+    "iran-indica-landrace": {
+        "name": "Iran Indica Landrace",
+        "breeder": "Copa Genetics",
+        "parents": {
+            "mother": "kandahar-landrace",
+            "father": "hindu-kush-landrace"
+        }
+    },
+    "kandahar-landrace": {
+        "name": "Kandahar Landrace",
+        "breeder": "Ancient Lines"
+    },
+    "hindu-kush-landrace": {
+        "name": "Hindu Kush Landrace",
+        "breeder": "Ancient Lines"
+    },
+    "snow-lotus": {
+        "name": "Snow Lotus",
+        "breeder": "Bodhi Genetics",
+        "parents": {
+            "mother": "afgooey",
+            "father": "blockhead"
+        }
+    },
+    "afgooey": {
+        "name": "Afgooey",
+        "breeder": "Unknown Northern CA"
+    },
+    "blockhead": {
+        "name": "Blockhead",
+        "breeder": "Spice of Life",
+        "parents": {
+            "mother": "Pakistani Landrace P19",
+            "father": "Sweet Tooth"
+        }
+    },
+     "Sweet Tooth": {
+        "name": "Sweet Tooth",
+        "breeder": "Spice of Life",
+        "parents": {
+            "mother": "Sweet Pink Grapefruit",
+            "father": "Blueberry"
+        }
+    },
+    "Sweet Pink Grapefruit": {
+        "name": "Sweet Pink Grapefruit",
+        "breeder": "Spice of Life",
+        "parents": {
+            "mother": "Grapefruit",
+            "father": "unknown"
+        }
+    },
+    "pineapple-donor": {
+        "name": "Pineapple Donor",
+        "thc": "??",
+        "breeder": "Triptoe Seed Co",
+        "parents": {
+            "mother": "pineapple-chunk-s1",
+            "father": "pineapple-chunk-s2"
+        }
+    },
+    "pineapple-chunk-s1": {
+        "name": "Pineapple Chunk S1",
+        "thc": "??",
+        "breeder": "Triptoe Seed Co",
+        "parents": {
+            "mother": "pineapple-chunk-original",
+            "father": "pineapple-chunk-reversal"
+        }
+    },
+    "pineapple-chunk-original": {
+        "name": "Pineapple Chunk Original",
+        "breeder": "Barney's Farm",
+        "parents": {
+            "mother": "pineapple",
+            "father": "cheese-skunk-1"
+        }
+    },
+    "pineapple": {
+        "name": "Pineapple",
+        "breeder": "Unknown"
+    },
+    "cheese-skunk-1": {
+        "name": "Cheese x Skunk #1",
+        "breeder": "Unknown"
+    },
+    "pineapple-chunk-reversal": {
+        "name": "Pineapple Chunk Reversal",
+        "breeder": "Triptoe Seed Co"
+    },
+    "pineapple-chunk-s2": {
+        "name": "Pineapple Chunk S2",
+        "thc": "??",
+        "breeder": "Triptoe Seed Co",
+        "parents": {
+            "mother": "pineapple-chunk-selection-4",
+            "father": "pineapple-chunk"
+        }
+    },
+    "pineapple-chunk-selection-4": {
+        "name": "Pineapple Chunk Selection #4",
+        "breeder": "Triptoe Seed Co"
+    },
+    "pineapple-chunk": {
+        "name": "Pineapple Chunk",
+        "breeder": "Barney's Farm"
+    },
+    "papayaa": {
+        "name": "Papayaa",
+        "thc": "??",
+        "cbd": "??",
+        "cbg": "??",
+        "growthTime": 0,
+        "yield": 0,
+        "dominance": "Hybrid",
+        "breeder": "Triptoe Seed Co",
+        "breederOrigin": "New York, USA",
+        "breederWebsite": "https://triptoeseed.co",
+        "flavors": ["Sweet", "Fruity", "Funky"],
+        "description": "A hybrid cross of Papaya Bliss and Pineapple Donor bred by Triptoe Seed Co.",
+        "productUrl": "#product-papayaa",
+        "parents": {
+            "mother": "papaya-bliss",
+            "father": "pineapple-donor"
+        }
+    },
+    "papaya-bliss": {
+        "name": "Papaya Bliss",
+        "thc": "??",
+        "breeder": "808 Genetics",
+        "parents": {
+            "mother": "papaya-juice",
+            "father": "papaya-male"
+        }
+    },
+    "papaya-juice": {
+        "name": "Papaya Juice",
+        "thc": "??",
+        "breeder": "808 Genetics",
+        "parents": {
+            "mother": "papaya",
+            "father": "papayagamo"
+        }
+    },
+    "papaya": {
+        "name": "Papaya",
+        "breeder": "Nirvana Seeds",
+        "parents": {
+            "mother": "citral-13",
+            "father": "ice-2"
+        }
+    },
+    "citral-13": {
+        "name": "Citral #13",
+        "breeder": "Nirvana Seeds"
+    },
+    "ice-2": {
+        "name": "Ice #2",
+        "breeder": "Nirvana Seeds"
+    },
+    "papayagamo": {
+        "name": "PapayaGMO",
+        "breeder": "Unknown",
+        "parents": {
+            "mother": "gmo",
+            "father": "papaya"
+        }
+    },
+    "gmo": {
+        "name": "GMO",
+        "breeder": "Skunkmasterflex"
+    },
+    "papaya-male": {
+        "name": "Papaya (Male)",
+        "thc": "??",
+        "breeder": "Unknown",
+        "parents": {
+            "mother": "papaya-ancestor-m1",
+            "father": "papaya-ancestor-m2"
+        }
+    },
+    "papaya-ancestor-m1": {
+        "name": "Papaya Ancestor M1",
+        "breeder": "Unknown"
+    },
+    "papaya-ancestor-m2": {
+        "name": "Papaya Ancestor M2",
+        "breeder": "Unknown"
+    },
+    "papas-cannon": {
+        "name": "Papas Cannon",
+        "thc": "??",
+        "cbd": "??",
+        "cbg": "??",
+        "growthTime": 0,
+        "yield": 0,
+        "dominance": "Hybrid",
+        "breeder": "Triptoe Seed Co",
+        "breederOrigin": "New York, USA",
+        "breederWebsite": "https://triptoeseed.co",
+        "flavors": [],
+        "description": "A hybrid cross of Space Papa and Handcannon bred by Triptoe Seed Co.",
+        "productUrl": "#product-papas-cannon",
+        "parents": {
+            "mother": "space-papa",
+            "father": "handcannon"
+        }
+    },
+    "space-papa": {
+        "name": "Space Papa",
+        "thc": 22.8,
+        "cbd": 0.8,
+        "cbg": 2,
+        "growthTime": 8,
+        "yield": 580,
+        "dominance": "Indica Dominant (65/35)",
+        "breeder": "Triptoe Seed Co",
+        "breederOrigin": "New York, USA",
+        "breederWebsite": "https://triptoeseed.co",
+        "breederNote": "Heavy feeder that rewards with intense tropical gas terpene profile.",
+        "flavors": ["Tropical", "Gas", "Fruity", "Pine"],
+        "description": "Space Papa combines the pungent sour diesel tones of Empire Strikes MAC with tropical papaya fruit nuances.",
+        "productUrl": "https://triptoeseed.co/product/space-papa/",
+        "parents": {
+            "mother": "papayaa",
+            "father": "empire-strikes-mac"
+        }
+    },
+    "empire-strikes-mac": {
+        "name": "Empire Strikes MAC",
+        "thc": "??",
+        "breeder": "Empire Breeding Co",
+        "parents": {
+            "mother": "empire-pie",
+            "father": "96-sour-mac"
+        }
+    },
+    "empire-pie": {
+        "name": "Empire Pie",
+        "breeder": "Empire Breeding Co",
+        "parents": {
+            "mother": "peach-pie",
+            "father": "empire-og"
+        }
+    },
+    "peach-pie": {
+        "name": "Peach Pie",
+        "breeder": "Unknown",
+        "parents": {
+            "mother": "peach-oz",
+            "father": "grape-pie-x-wedding-crasher"
+        }
+    },
+    "peach-oz": {
+        "name": "Peach OZ",
+        "breeder": "Unknown"
+    },
+    "grape-pie-x-wedding-crasher": {
+        "name": "Grape Pie x Wedding Crasher",
+        "breeder": "Unknown"
+    },
+    "empire-og": {
+        "name": "Empire OG",
+        "breeder": "Empire Breeding Co"
+    },
+    "96-sour-mac": {
+        "name": "96 Sour MAC",
+        "breeder": "Capulator",
+        "parents": {
+            "mother": "mac-1",
+            "father": "ecsd-1996-cut"
+        }
+    },
+    "mac-1": {
+        "name": "MAC 1",
+        "breeder": "Capulator"
+    },
+    "ecsd-1996-cut": {
+        "name": "ECSD 1996 Cut",
+        "breeder": "Weasel Cut"
+    },
+    "handcannon": {
+        "name": "Handcannon",
+        "thc": 22.0,
+        "cbd": 2.2,
+        "cbg": 3,
+        "growthTime": 6,
+        "yield": 500,
+        "dominance": "Indica Dominant (70/30)",
+        "breeder": "Triptoe Seed Co",
+        "breederOrigin": "New York, USA",
+        "breederWebsite": "https://triptoeseed.co",
+        "breederNote": "Loves the Plant",
+        "flavors": ["Earthy", "Berry", "Gas"],
+        "description": "High-level medicinal profile loaded with CBD/CBG entourage effects works great for my seizures.",
+        "productUrl": "https://triptoeseed.co/product/handcannon-f1/",
+        "parents": {
+            "mother": "savage-mendo",
+            "father": "6-shooter"
+        }
+    },
+    "savage-mendo": {
+        "name": "Savage Mendo",
+        "thc": "??",
+        "breeder": "HumboldtCSI",
+        "parents": {
+            "mother": "sfv-og-kush",
+            "father": "mendocino-purple"
+        }
+    },
+    "sfv-og-kush": {
+        "name": "SFV OG Kush",
+        "thc": 24.0,
+        "breeder": "CSI Humboldt",
+        "parents": {
+            "mother": "og-kush-pheno",
+            "father": "sfv-cut-ancestor"
+        }
+    },
+    "og-kush-pheno": {
+        "name": "OG Kush Pheno",
+        "breeder": "Unknown"
+    },
+    "sfv-cut-ancestor": {
+        "name": "SFV Cut Ancestor",
+        "breeder": "Unknown"
+    },
+    "mendocino-purple": {
+        "name": "Mendocino Purple",
+        "thc": 20.0,
+        "breeder": "Traditional / Mendocino",
+        "parents": {
+            "mother": "emerald-triangle-heirloom",
+            "father": "purple-indica-landrace"
+        }
+    },
+    "emerald-triangle-heirloom": {
+        "name": "Emerald Triangle Heirloom",
+        "breeder": "Unknown"
+    },
+    "purple-indica-landrace": {
+        "name": "Purple Indica Landrace",
+        "breeder": "Unknown"
+    },
+    "6-shooter": {
+        "name": "6 Shooter",
+        "thc": "??",
+        "breeder": "Empire Breeding Co",
+        "parents": {
+            "mother": "the-menage",
+            "father": "face-on-fire"
+        }
+    },
+    "the-menage": {
+        "name": "The Ménage",
+        "thc": "??",
+        "breeder": "Seed Junky",
+        "parents": {
+            "mother": "zkittlez-x-triangle-kush-bx3",
+            "father": "gelato-41-x-kush-mints-11"
+        }
+    },
+    "zkittlez-x-triangle-kush-bx3": {
+        "name": "Zkittlez X Triangle Kush BX3",
+        "breeder": "Seed Junky"
+    },
+    "gelato-41-x-kush-mints-11": {
+        "name": "Gelato 41 X Kush Mints 11",
+        "breeder": "Seed Junky"
+    },
+    "face-on-fire": {
+        "name": "Face on Fire",
+        "thc": 21.0,
+        "breeder": "Archive Seed Bank",
+        "parents": {
+            "mother": "face-off-og",
+            "father": "fire-alien-kush"
+        }
+    },
+    "face-off-og": {
+        "name": "Face Off OG",
+        "breeder": "Archive Seed Bank"
+    },
+    "fire-alien-kush": {
+        "name": "Fire Alien Kush",
+        "breeder": "OG Raskal",
+        "parents": {
+            "mother": "Fire Kush",
+            "father": "Alien Kush"
+        }
+    },
+     "fire-kush": {
+        "name": "Fire Kush",
+        "breeder": "OG Raskal",
+        "parents": {
+            "mother": "OG Kush: Fire Cut"
+        }
+    },
+    "chem-orchard": {
+        "name": "Chem Orchard",
+        "thc": "??",
+        "cbd": "??",
+        "cbg": "??",
+        "growthTime": 0,
+        "yield": 0,
+        "dominance": "Hybrid",
+        "breeder": "Triptoe Seed Co",
+        "breederOrigin": "New York, USA",
+        "breederWebsite": "https://triptoeseed.co",
+        "flavors": [],
+        "description": "A hybrid cross of Ancient Apple #4 and Chembrulee F2 bred by Triptoe Seed Co.",
+        "productUrl": "https://triptoeseed.co/product/toe-packs/",
+        "parents": {
+            "mother": "ancient-apple-4",
+            "father": "chembrulee-f2"
+        }
+    },
+    "ancient-apple-4": {
+        "name": "Ancient Apple #4",
+        "thc": "??",
+        "breeder": "Triptoe Seed Co",
+        "parents": {
+            "mother": "ancient-lights",
+            "father": "pineapple-donor"
+        }
+    },
+    "chembrulee-f2": {
+        "name": "Chembrulee F2",
+        "thc": "??",
+        "breeder": "Covert Genetics",
+        "parents": {
+            "mother": "copper-chem",
+            "father": "lemon-brulee"
+        }
+    },
+    "copper-chem": {
+        "name": "Copper Chem",
+        "breeder": "Chemdog / Relentless Genetics",
+        "parents": {
+            "mother": "stardawg",
+            "father": "fire-alien-kush"
+        }
+    },
+    "stardawg": {
+        "name": "Stardawg",
+        "breeder": "Top Dawg Genetics"
+    },
+    "lemon-brulee": {
+        "name": "Lemon Brulee",
+        "breeder": "Covert Genetics",
+        "parents": {
+            "mother": "lemon-kush",
+            "father": "sour-diesel-bx3"
+        }
+    },
+    "lemon-kush": {
+        "name": "Lemon Kush",
+        "breeder": "Unknown"
+    },
+    "sour-diesel-bx3": {
+        "name": "Sour Diesel BX3",
+        "breeder": "Karma Genetics"
+    },
+    "papas-cosmic-chem": {
+        "name": "Papas Cosmic Chem",
+        "thc": "??",
+        "cbd": "??",
+        "cbg": "??",
+        "growthTime": 0,
+        "yield": 0,
+        "dominance": "Hybrid",
+        "breeder": "Triptoe Seed Co",
+        "breederOrigin": "New York, USA",
+        "breederWebsite": "https://triptoeseed.co",
+        "flavors": [],
+        "description": "A hybrid cross of Space Papa #5 and Chembrulee F2 bred by Triptoe Seed Co.",
+        "productUrl": "https://triptoeseed.co/product/toe-packs/",
+        "parents": {
+            "mother": "space-papa-5",
+            "father": "chembrulee-f2"
+        }
+    },
+    "space-papa-5": {
+        "name": "Space Papa #5",
+        "thc": 22.7,
+        "breeder": "Triptoe Seed Co",
+        "parents": {
+            "mother": "papayaa",
+            "father": "empire-strikes-mac"
+        }
+    },
+    "sunchstain": {
+        "name": "SunchStain",
+        "thc": "??",
+        "cbd": "??",
+        "cbg": "??",
+        "growthTime": 0,
+        "yield": 0,
+        "dominance": "Hybrid",
+        "breeder": "Triptoe Seed Co",
+        "breederOrigin": "New York, USA",
+        "breederWebsite": "https://triptoeseed.co",
+        "flavors": [],
+        "description": "A hybrid cross of Sundown and Chembrulee F2 bred by Triptoe Seed Co.",
+        "productUrl": "https://triptoeseed.co/product/toe-packs/",
+        "parents": {
+            "mother": "sundown",
+            "father": "chembrulee-f2"
+        }
+    },
+    "sundown": {
+        "name": "Sundown",
+        "thc": "??",
+        "breeder": "Triptoe Seed Co",
+        "parents": {
+            "mother": "animal-tree-x-face-on-fire",
+            "father": "handcannon"
+        }
+    },
+    "animal-tree-x-face-on-fire": {
+        "name": "Animal Tree x Face on Fire",
+        "breeder": "Unknown",
+        "parents": {
+            "mother": "animal-tree",
+            "father": "face-on-fire"
+        }
+    },
+    "animal-tree": {
+        "name": "Animal Tree",
+        "breeder": "Seed Junky Genetics"
+    },
+    "distortion": {
+        "name": "Distortion",
+        "thc": "??",
+        "cbd": "??",
+        "cbg": "??",
+        "growthTime": 0,
+        "yield": 0,
+        "dominance": "Hybrid",
+        "breeder": "Triptoe Seed Co",
+        "breederOrigin": "New York, USA",
+        "breederWebsite": "https://triptoeseed.co",
+        "flavors": [],
+        "description": "A hybrid cross of Wicked Sour #3 and Chembrulee F2 bred by Triptoe Seed Co.",
+        "productUrl": "https://triptoeseed.co/product/toe-packs/",
+        "parents": {
+            "mother": "wicked-sour-3",
+            "father": "chembrulee-f2"
+        }
+    },
+    "wicked-sour-3": {
+        "name": "Wicked Sour #3",
+        "thc": "??",
+        "breeder": "Chemmalab",
+        "parents": {
+            "mother": "sourdawg-x-i95-bx1",
+            "father": "tahoe-alien-x-tripoli"
+        }
+    },
+    "sourdawg-x-i95-bx1": {
+        "name": "Sourdawg x I95 BX1",
+        "breeder": "Chemmalab",
+        "parents": {
+            "mother": "sourdawg",
+            "father": "i95-bx1"
+        }
+    },
+    "sourdawg": {
+        "name": "Sourdawg",
+        "breeder": "Unknown"
+    },
+    "i95-bx1": {
+        "name": "I95 BX1",
+        "breeder": "Top Dawg Genetics"
+    },
+    "tahoe-alien-x-tripoli": {
+        "name": "Tahoe Alien x Tripoli",
+        "breeder": "Chemmalab",
+        "parents": {
+            "mother": "tahoe-alien",
+            "father": "tripoli"
+        }
+    },
+    "tahoe-alien": {
+        "name": "Tahoe Alien",
+        "breeder": "Alien Genetics"
+    },
+    "tripoli": {
+        "name": "Tripoli",
+        "breeder": "Unknown"
+    },
+    "ionic": {
+        "name": "Ionic",
+        "thc": "??",
+        "cbd": "??",
+        "cbg": "??",
+        "growthTime": 0,
+        "yield": 0,
+        "dominance": "Hybrid",
+        "breeder": "Triptoe Seed Co",
+        "breederOrigin": "New York, USA",
+        "breederWebsite": "https://triptoeseed.co",
+        "flavors": [],
+        "description": "A hybrid cross of Ion Cannon and Chembrulee F2 bred by Triptoe Seed Co.",
+        "productUrl": "https://triptoeseed.co/product/toe-packs/",
+        "parents": {
+            "mother": "ion-cannon",
+            "father": "chembrulee-f2"
+        }
+    },
+    "ion-cannon": {
+        "name": "Ion Cannon",
+        "thc": "??",
+        "cbd": "??",
+        "cbg": "??",
+        "growthTime": 10,
+        "yield": 480,
+        "dominance": "Sativa Dominant (60/40)",
+        "breeder": "Triptoe Seed Co",
+        "breederOrigin": "New York, USA",
+        "breederWebsite": "https://triptoeseed.co",
+        "breederNote": "Feminized only. Excellent mold tolerance and high pest resistance outdoors.",
+        "flavors": ["Citrus", "Berry", "Gas"],
+        "description": "Feminized strain offering rocket-ship vigor, citrus terpenes, and vibrant magenta sugar leaves.",
+        "productUrl": "https://triptoeseed.co/product/ion-cannon/",
+        "parents": {
+            "mother": "azula",
+            "father": "handcannon-f2"
+        }
+    },
+    "azula": {
+        "name": "Azula",
+        "thc": "??",
+        "breeder": "Triptoe Seed Co",
+        "parents": {
+            "mother": "blue-beam",
+            "father": "critical-hog"
+        }
+    },
+    "blue-beam": {
+        "name": "Blue Beam",
+        "thc": "??",
+        "breeder": "1904 Genetics",
+        "parents": {
+            "mother": "blue-dream",
+            "father": "laser-beam-og"
+        }
+    },
+    "blue-dream": {
+        "name": "Blue Dream",
+        "breeder": "Santa Cruz Cut"
+    },
+    "laser-beam-og": {
+        "name": "Laser Beam OG",
+        "breeder": "1904 Genetics"
+    },
+    "critical-hog": {
+        "name": "Critical Hog",
+        "thc": "??",
+        "breeder": "T.H. Seeds",
+        "parents": {
+            "mother": "critical-mass",
+            "father": "tennessee-hog"
+        }
+    },
+    "critical-mass": {
+        "name": "Critical Mass",
+        "breeder": "Mr. Nice Seedbank"
+    },
+    "tennessee-hog": {
+        "name": "Tennessee Hog",
+        "breeder": "T.H. Seeds"
+    },
+    "handcannon-f2": {
+        "name": "Handcannon F2",
+        "thc": "??",
+        "breeder": "Triptoe Seed Co",
+        "parents": {
+            "mother": "savage-mendo",
+            "father": "6-shooter"
+        }
+    },
+    "canine-chemfection": {
+        "name": "Canine Chemfection",
+        "thc": "??",
+        "cbd": "??",
+        "cbg": "??",
+        "growthTime": 0,
+        "yield": 0,
+        "dominance": "Hybrid",
+        "breeder": "Triptoe Seed Co",
+        "breederOrigin": "New York, USA",
+        "breederWebsite": "https://triptoeseed.co",
+        "flavors": [],
+        "description": "A hybrid cross of DoggystyleX and Chembrulee F2 bred by Triptoe Seed Co.",
+        "productUrl": "#https://triptoeseed.co/product/toe-packs/",
+        "parents": {
+            "mother": "doggystylex",
+            "father": "chembrulee-f2"
+        }
+    },
+    "doggystylex": {
+        "name": "DoggystyleX",
+        "thc": "??",
+        "breeder": "Triptoe Seed Co",
+        "parents": {
+            "mother": "doggiestyle",
+            "father": "chemxhaze"
+        }
+    },
+    "doggiestyle": {
+        "name": "Doggiestyle",
+        "thc": "??",
+        "breeder": "Mass Medical Strains",
+        "parents": {
+            "mother": "putang-s1",
+            "father": "chem-91"
+        }
+    },
+    "putang-s1": {
+        "name": "PuTang S1",
+        "breeder": "Mass Medical Strains",
+        "parents": {
+            "mother": "putang",
+            "father": "putang-s1-parent-f"
+        }
+    },
+    "putang": {
+        "name": "PuTang",
+        "breeder": "Mass Medical Strains",
+        "parents": {
+            "mother": "star-pupil",
+            "father": "tangie"
+        }
+    },
+    "star-pupil": {
+        "name": "Star Pupil",
+        "breeder": "Mass Medical Strains",
+        "parents": {
+            "mother": "thai-sativa",
+            "father": "afghani-pakistani"
+        }
+    },
+    "thai-sativa": {
+        "name": "Thai Sativa",
+        "breeder": "Unknown"
+    },
+    "afghani-pakistani": {
+        "name": "Afghani x Pakistani",
+        "breeder": "Unknown"
+    },
+    "tangie": {
+        "name": "Tangie",
+        "breeder": "Crockett Family Farms"
+    },
+    "putang-s1-parent-f": {
+        "name": "PuTang S1 Parent F",
+        "breeder": "Mass Medical Strains"
+    },
+    "chem-91": {
+        "name": "Chem 91",
+        "thc": "??",
+        "breeder": "Skunk VA",
+        "parents": {
+            "mother": "chemdog-original-lineage-m",
+            "father": "chemdog-original-lineage-f"
+        }
+    },
+    "chemdog-original-lineage-m": {
+        "name": "Chemdog Original Lineage M",
+        "breeder": "Skunk VA"
+    },
+    "chemdog-original-lineage-f": {
+        "name": "Chemdog Original Lineage F",
+        "breeder": "Skunk VA"
+    },
+    "chemxhaze": {
+        "name": "ChemxHaze",
+        "thc": "??",
+        "breeder": "Unknown",
+        "parents": {
+            "mother": "chemdog-cut",
+            "father": "original-haze"
+        }
+    },
+    "chemdog-cut": {
+        "name": "Chemdog Cut",
+        "breeder": "Unknown"
+    },
+    "original-haze": {
+        "name": "Original Haze",
+        "breeder": "Unknown"
+    },
+    "dsx": {
+        "name": "DSX",
+        "thc": "??",
+        "cbd": "??",
+        "cbg": "??",
+        "growthTime": 0,
+        "yield": 0,
+        "dominance": "Hybrid",
+        "breeder": "Triptoe Seed Co",
+        "breederOrigin": "New York, USA",
+        "breederWebsite": "https://triptoeseed.co",
+        "flavors": [],
+        "description": "A hybrid cross featuring DoggystyleX bred by Triptoe Seed Co.",
+        "productUrl": "#product-dsx",
+        "parents": {
+            "mother": "doggystylex",
+            "father": "classified-father"
+        }
+    },
+    "classified-father": {
+        "name": "Classified Father",
+        "thc": "??",
+        "breeder": "Triptoe Seed Co",
+        "parents": {
+            "mother": "unknown",
+            "father": "unknown"
+        }
+    },
+    "unknown": {
+        "name": "Unknown",
+        "breeder": "Unknown"
+    },
+    "chembrulee-f3": {
+        "name": "Chembrulee f3",
+        "thc": "??",
+        "cbd": "??",
+        "cbg": "??",
+        "growthTime": 0,
+        "yield": 0,
+        "dominance": "Hybrid",
+        "breeder": "Triptoe Seed Co",
+        "breederOrigin": "New York, USA",
+        "breederWebsite": "https://triptoeseed.co",
+        "breederNote": "Line-bred F3 selection from Chembrulee F2 stock.",
+        "flavors": [],
+        "description": "An F3 generation cross of Chembrulee F2 lines bred by Triptoe Seed Co.",
+        "productUrl": "https://triptoeseed.co/product/toe-packs/",
+        "parents": {
+            "mother": "chembrulee-f2",
+            "father": "chembrulee-f2"
+        }
+    },
+    "gangbaby": {
+        "name": "GangBaby",
+        "thc": "??",
+        "cbd": "??",
+        "cbg": "??",
+        "growthTime": 0,
+        "yield": 0,
+        "dominance": "Hybrid",
+        "breeder": "Triptoe Seed Co",
+        "breederOrigin": "New York, USA",
+        "breederWebsite": "https://triptoeseed.co",
+        "flavors": [],
+        "description": "A hybrid cross of Jellyhoe #3 and Chembrulee F2 bred by Triptoe Seed Co.",
+        "productUrl": "https://triptoeseed.co/product/toe-packs/",
+        "parents": {
+            "mother": "jellyhoe-3",
+            "father": "chembrulee-f2"
+        }
+    },
+    "jellyhoe-3": {
+        "name": "Jellyhoe #3",
+        "thc": "??",
+        "breeder": "MacksTerpz",
+        "parents": {
+            "mother": "gmo-x-i95",
+            "father": "oreoz-x-jellydonutz"
+        }
+    },
+    "gmo-x-i95": {
+        "name": "GMO x I95",
+        "breeder": "MacksTerpz",
+        "parents": {
+            "mother": "gmo",
+            "father": "i95"
+        }
+    },
+    "i95": {
+        "name": "I95",
+        "breeder": "Top Dawg Genetics"
+    },
+    "oreoz-x-jellydonutz": {
+        "name": "Oreoz x Jellydonutz",
+        "breeder": "MacksTerpz",
+        "parents": {
+            "mother": "oreoz",
+            "father": "jellydonutz"
+        }
+    },
+    "oreoz": {
+        "name": "Oreoz",
+        "breeder": "Andlynn Farms / Max Yields"
+    },
+    "jellydonutz": {
+        "name": "Jellydonutz",
+        "breeder": "Humboldt Seed Company"
+    },
+    "ox-wis": {
+        "name": "Ox Wis",
+        "thc": "??",
+        "cbd": "??",
+        "cbg": "??",
+        "growthTime": 0,
+        "yield": 0,
+        "dominance": "Hybrid",
+        "breeder": "Triptoe Seed Co",
+        "breederOrigin": "New York, USA",
+        "breederWebsite": "https://triptoeseed.co",
+        "flavors": [],
+        "description": "A hybrid cross of Oaxaca landrace and Wicked Sour bred by Triptoe Seed Co.",
+        "productUrl": "#product-ox-wis",
+        "parents": {
+            "mother": "oaxaca-landrace",
+            "father": "wicked-sour"
+        }
+    },
+    "oaxaca-landrace": {
+        "name": "Oaxaca Landrace",
+        "thc": "??",
+        "breeder": "Traditional / Landrace",
+        "parents": {
+            "mother": "oaxaca-indigenous-mother",
+            "father": "oaxaca-indigenous-father"
+        }
+    },
+    "oaxaca-indigenous-mother": {
+        "name": "Oaxaca Indigenous Mother",
+        "breeder": "Landrace"
+    },
+    "oaxaca-indigenous-father": {
+        "name": "Oaxaca Indigenous Father",
+        "breeder": "Landrace"
+    },
+    "wicked-sour": {
+        "name": "Wicked Sour",
+        "thc": "??",
+        "breeder": "Chemmalab",
+        "parents": {
+            "mother": "sourdawg-x-i95-bx1",
+            "father": "tahoe-alien-x-tripoli"
+        }
+    },
+    "bhangara": {
+        "name": "Bhangara",
+        "thc": "??",
+        "cbd": "??",
+        "cbg": "??",
+        "growthTime": 0,
+        "yield": 0,
+        "dominance": "Hybrid",
+        "breeder": "Triptoe Seed Co",
+        "breederOrigin": "New York, USA",
+        "breederWebsite": "https://triptoeseed.co",
+        "flavors": [],
+        "description": "A hybrid cross of Canine Chemfection and Rasoli landrace bred by Triptoe Seed Co.",
+        "productUrl": "#product-bhangara",
+        "parents": {
+            "mother": "canine-chemfection",
+            "father": "rasoli-landrace"
+        }
+    },
+    "rasoli-landrace": {
+        "name": "Rasoli Landrace",
+        "thc": "??",
+        "breeder": "Traditional / Landrace",
+        "parents": {
+            "mother": "rasoli-indigenous-mother",
+            "father": "rasoli-indigenous-father"
+        }
+    },
+    "rasoli-indigenous-mother": {
+        "name": "Rasoli Indigenous Mother",
+        "breeder": "Landrace"
+    },
+    "rasoli-indigenous-father": {
+        "name": "Rasoli Indigenous Father",
+        "breeder": "Landrace"
+    },
+    "papa-style": {
+        "name": "Papa Style",
+        "thc": "??",
+        "cbd": "??",
+        "cbg": "??",
+        "growthTime": 0,
+        "yield": 0,
+        "dominance": "Hybrid",
+        "breeder": "Triptoe Seed Co",
+        "breederOrigin": "New York, USA",
+        "breederWebsite": "https://triptoeseed.co",
+        "flavors": [],
+        "description": "A hybrid cross of DoggystyleX and Space Papa F1p2 bred by Triptoe Seed Co.",
+        "productUrl": "#product-papa-style",
+        "parents": {
+            "mother": "doggystylex",
+            "father": "space-papa-f1p2"
+        }
+    },
+    "space-papa-f1p2": {
+        "name": "Space Papa F1p2",
+        "thc": 22.7,
+        "breeder": "Triptoe Seed Co",
+        "parents": {
+            "mother": "papayaa",
+            "father": "empire-strikes-mac"
+        }
+    },
+    "papas-sour": {
+        "name": "Papas Sour",
+        "thc": "??",
+        "cbd": "??",
+        "cbg": "??",
+        "growthTime": 0,
+        "yield": 0,
+        "dominance": "Hybrid",
+        "breeder": "Triptoe Seed Co",
+        "breederOrigin": "New York, USA",
+        "breederWebsite": "https://triptoeseed.co",
+        "flavors": [],
+        "description": "A hybrid cross of Wicked Sour #3 and Space Papa F1p2 bred by Triptoe Seed Co.",
+        "productUrl": "#product-papas-sour",
+        "parents": {
+            "mother": "wicked-sour-3",
+            "father": "space-papa-f1p2"
+        }
+    },
+    "sour-gold": {
+        "name": "Sour Gold",
+        "thc": "??",
+        "cbd": "??",
+        "cbg": "??",
+        "growthTime": 0,
+        "yield": 0,
+        "dominance": "Hybrid",
+        "breeder": "Triptoe Seed Co",
+        "breederOrigin": "New York, USA",
+        "breederWebsite": "https://triptoeseed.co",
+        "flavors": [],
+        "description": "A hybrid cross of Acapulco Gold #6 and Wicked Sour bred by Triptoe Seed Co.",
+        "productUrl": "#product-sour-gold",
+        "parents": {
+            "mother": "acapulco-gold-6",
+            "father": "wicked-sour"
+        }
+    },
+    "acapulco-gold-6": {
+        "name": "Acapulco Gold #6",
+        "thc": "??",
+        "breeder": "Triptoe Seed Co",
+        "parents": {
+            "mother": "acapulco-gold-landrace-mother",
+            "father": "acapulco-gold-landrace-father"
+        }
+    },
+    "acapulco-gold-landrace-mother": {
+        "name": "Acapulco Gold Landrace Mother",
+        "breeder": "Landrace"
+    },
+    "acapulco-gold-landrace-father": {
+        "name": "Acapulco Gold Landrace Father",
+        "breeder": "Landrace"
+    },
+    "fresh-kills-v2": {
+        "name": "Fresh Kills V2",
+        "thc": "??",
+        "cbd": "??",
+        "cbg": "??",
+        "growthTime": 0,
+        "yield": 0,
+        "dominance": "Hybrid",
+        "breeder": "Triptoe Seed Co",
+        "breederOrigin": "New York, USA",
+        "breederWebsite": "https://triptoeseed.co",
+        "breederNote": "Version 2 incorporating authentic landrace genetics.",
+        "flavors": [],
+        "description": "A hybrid cross of FreshKills and Himalayan Rasoli landrace bred by Triptoe Seed Co.",
+        "productUrl": "#product-fresh-kills-v2",
+        "parents": {
+            "mother": "freshkills",
+            "father": "himalayan-rasoli-landrace"
+        }
+    },
+    "freshkills": {
+        "name": "FreshKills",
+        "thc": "??",
+        "breeder": "Triptoe Seed Co",
+        "parents": {
+            "mother": "classified-mother",
+            "father": "classified-father"
+        }
+    },
+    "classified-mother": {
+        "name": "Classified Mother",
+        "thc": "??",
+        "breeder": "Triptoe Seed Co",
+        "parents": {
+            "mother": "redacted",
+            "father": "redacted"
+        }
+    },
+    "himalayan-rasoli-landrace": {
+        "name": "Himalayan Rasoli Landrace",
+        "thc": "??",
+        "breeder": "Traditional / Landrace",
+        "parents": {
+            "mother": "himalayan-rasoli-indigenous-mother",
+            "father": "himalayan-rasoli-indigenous-father"
+        }
+    },
+    "himalayan-rasoli-indigenous-mother": {
+        "name": "Himalayan Rasoli Indigenous Mother",
+        "breeder": "Landrace"
+    },
+    "himalayan-rasoli-indigenous-father": {
+        "name": "Himalayan Rasoli Indigenous Father",
+        "breeder": "Landrace"
+    },
+    "redacted": {
+        "name": "Redacted",
+        "breeder": "Redacted",
+        "description": "Genetics redacted for ~ reasons."
+    },
+    "experiment-626": {
+        "name": "Experiment 626",
+        "thc": "??",
+        "cbd": "??",
+        "cbg": "??",
+        "growthTime": 0,
+        "yield": 0,
+        "dominance": "Hybrid",
+        "breeder": "Triptoe Seed Co",
+        "breederOrigin": "New York, USA",
+        "breederWebsite": "https://triptoeseed.co",
+        "breederNote": "Classified genetics.",
+        "flavors": [],
+        "description": "Experimental proprietary cross with classified lineage bred by Triptoe Seed Co.",
+        "productUrl": "https://triptoeseed.co/product/experiment-626/",
+        "parents": {
+            "mother": "classified-mother",
+            "father": "classified-father"
+        }
+    },
+    "spite": {
+        "name": "Spite",
+        "thc": "??",
+        "cbd": "??",
+        "cbg": "??",
+        "growthTime": 0,
+        "yield": 0,
+        "dominance": "Hybrid",
+        "breeder": "Triptoe Seed Co",
+        "breederOrigin": "New York, USA",
+        "breederWebsite": "https://triptoeseed.co",
+        "flavors": [],
+        "description": "A hybrid cross of Envious and Kiwi Cheesecake bred by Triptoe Seed Co.",
+        "productUrl": "https://triptoeseed.co/product/spite/",
+        "parents": {
+            "mother": "envious",
+            "father": "kiwi-cheesecake"
+        }
+    },
+    "envious": {
+        "name": "Envious",
+        "thc": "??",
+        "breeder": "Triptoe Seed Co",
+        "parents": {
+            "mother": "jellyhoe-3",
+            "father": "wicked-sour"
+        }
+    },
+    "kiwi-cheesecake": {
+        "name": "Kiwi Cheesecake",
+        "thc": 27.0,
+        "cbd": 0.4,
+        "cbg": 1.5,
+        "growthTime": 9,
+        "yield": 525,
+        "dominance": "Hybrid (50/50)",
+        "breeder": "Little Lake Valley Seed Co",
+        "breederOrigin": "California, USA",
+        "breederWebsite": "https://www.tbeezle.com/black-market-donuts",
+        "breederNote": "Craft genetic preservation and complex terpene stacking.",
+        "flavors": ["Sweet", "Fruity", "Earthy", "Citrus"],
+        "description": "Kiwi Cheesecake is an exceptionally complex hybrid bred by Little Lake Valley Seed Co, combining heavy dessert notes with exotic tropical gas profiles.",
+        "productUrl": "#product-kiwi-cheesecake",
+        "parents": {
+            "mother": "kiwi-cheesecake-female-cross",
+            "father": "lychee"
+        }
+    },
+    "kiwi-cheesecake-female-cross": {
+        "name": "(Strawnana x 14er Special) x Peach Pie",
+        "thc": 25.5,
+        "breeder": "Little Lake Valley Seed Co",
+        "parents": {
+            "mother": "strawnana-x-14er-special",
+            "father": "peach-pie"
+        }
+    },
+    "strawnana-x-14er-special": {
+        "name": "Strawnana x 14er Special",
+        "thc": 24.0,
+        "breeder": "Unknown",
+        "parents": {
+            "mother": "strawberry-banana",
+            "father": "14er-special"
+        }
+    },
+    "strawberry-banana": {
+        "name": "Strawberry Banana",
+        "breeder": "DNA Genetics / Reserva Privada"
+    },
+    "14er-special": {
+        "name": "14er Special",
+        "breeder": "14er Holistics"
+    },
+    "peach-pie": {
+        "name": "Peach Pie",
+        "thc": 26.0,
+        "breeder": "Little Lake Valley Seed Co",
+        "parents": {
+            "mother": "peach-oz",
+            "father": "grape-pie-x-wedding-crasher"
+        }
+    },
+    "lychee": {
+        "name": "Lychee",
+        "thc": 28.0,
+        "breeder": "Little Lake Valley Seed Co",
+        "parents": {
+            "mother": "sour-diesel-x-zkittlez",
+            "father": "feijoa"
+        }
+    },
+    "sour-diesel-x-zkittlez": {
+        "name": "Sour Diesel x Zkittlez",
+        "thc": 26.5,
+        "breeder": "Unknown",
+        "parents": {
+            "mother": "sour-diesel",
+            "father": "zkittlez"
+        }
+    },
+    "feijoa": {
+        "name": "Feijoa",
+        "thc": 25.0,
+        "breeder": "Little Lake Valley Seed Co",
+        "parents": {
+            "mother": "strawguava",
+            "father": "expiration-date"
+        }
+    },
+    "strawguava": {
+        "name": "Strawguava",
+        "breeder": "Karma Genetics",
+        "parents": {
+            "mother": "strawberry-banana",
+            "father": "papaya"
+        }
+    },
+    "expiration-date": {
+        "name": "Expiration Date",
+        "thc": "??",
+        "breeder": "Unknown",
+        "parents": {
+            "mother": "cookies-and-cream-13",
+            "father": "shallot-sashimi"
+        }
+    },
+    "cookies-and-cream-13": {
+        "name": "Cookies and Cream #13",
+        "breeder": "Exotic Genetix",
+        "parents": {
+            "mother": "starfighter",
+            "father": "girl-scout-cookies"
+        }
+    },
+    "starfighter": {
+        "name": "Starfighter",
+        "breeder": "Alien Genetics"
+    },
+    "girl-scout-cookies": {
+        "name": "Girl Scout Cookies",
+        "breeder": "Cookie Fam"
+    },
+    "shallot-sashimi": {
+        "name": "Shallot Sashimi",
+        "thc": "??",
+        "breeder": "Humboldt Seed Co / Seed Bank",
+        "parents": {
+            "mother": "gmo",
+            "father": "faux-fauna"
+        }
+    },
+    "faux-fauna": {
+        "name": "Faux Fauna",
+        "thc": "??",
+        "breeder": "Unknown",
+        "parents": {
+            "mother": "banana-og-x-heirloom-og",
+            "father": "sunset-sherbert"
+        }
+    },
+    "banana-og-x-heirloom-og": {
+        "name": "Banana OG x Heirloom OG",
+        "breeder": "Unknown",
+        "parents": {
+            "mother": "banana-og",
+            "father": "heirloom-og"
+        }
+    },
+    "banana-og": {
+        "name": "Banana OG",
+        "breeder": "OrgnKid"
+    },
+    "heirloom-og": {
+        "name": "Heirloom OG",
+        "breeder": "Traditional",
+        "parents": {
+            "mother": "sfv-og-x-hollywood-pure-kush",
+            "father": "deadhead-og"
+        }
+    },
+    "sfv-og-x-hollywood-pure-kush": {
+        "name": "SFV OG x Hollywood Pure Kush",
+        "breeder": "Unknown",
+        "parents": {
+            "mother": "sfv-og-kush",
+            "father": "hollywood-pure-kush"
+        }
+    },
+    "hollywood-pure-kush": {
+        "name": "Hollywood Pure Kush",
+        "breeder": "Traditional Southern California"
+    },
+    "deadhead-og": {
+        "name": "Deadhead OG",
+        "breeder": "Cali Connection",
+        "parents": {
+            "mother": "sfv-og-kush",
+            "father": "chem-91"
+        }
+    },
+    "sunset-sherbert": {
+        "name": "Sunset Sherbert",
+        "breeder": "Jigga / Cookie Fam"
+    },
+    "subwoofer": {
+        "name": "Subwoofer",
+        "thc": "??",
+        "cbd": "??",
+        "cbg": "??",
+        "growthTime": 0,
+        "yield": 0,
+        "dominance": "Hybrid",
+        "breeder": "Triptoe Seed Co",
+        "breederOrigin": "New York, USA",
+        "breederWebsite": "https://triptoeseed.co",
+        "flavors": ["Loud"],
+        "description": "A cross to rattle your bones.",
+        "productUrl": "https://triptoeseed.co/product/subwoofer/",
+        "parents": {
+            "mother": "pimpcup",
+            "father": "kiwi-cheesecake"
+        }
+    },
+    "pimpcup": {
+        "name": "Pimpcup",
+        "thc": "??",
+        "breeder": "Triptoe Seed Co",
+        "parents": {
+            "mother": "jellyhoe-3",
+            "father": "spacepapa-f1p2"
+        }
+    },
+    "spacepapa-f1p2": {
+        "name": "SpacePapa F1P2",
+        "thc": "??",
+        "breeder": "Triptoe Seed Co",
+        "parents": {
+            "mother": "papayaa",
+            "father": "empire-strikes-mac"
+        }
+    },
+    "overcaked": {
+        "name": "Overcaked",
+        "thc": "??",
+        "cbd": "??",
+        "cbg": "??",
+        "growthTime": 0,
+        "yield": 0,
+        "dominance": "Hybrid",
+        "breeder": "Triptoe Seed Co",
+        "breederOrigin": "New York, USA",
+        "breederWebsite": "https://triptoeseed.co",
+        "flavors": [],
+        "description": "A hybrid cross of Blue Widow and Kiwi Cheesecake bred by Triptoe Seed Co.",
+        "productUrl": "https://triptoeseed.co/product/overcaked/",
+        "parents": {
+            "mother": "blue-widow",
+            "father": "kiwi-cheesecake"
+        }
+    },
+    "blue-widow": {
+        "name": "Blue Widow",
+        "thc": "??",
+        "breeder": "Dinafem",
+        "parents": {
+            "mother": "blueberry",
+            "father": "white-widow"
+        }
+    },
+    "blueberry": {
+        "name": "Blueberry",
+        "thc": "??",
+        "breeder": "DJ Short",
+        "parents": {
+            "mother": "exotic-indica-afghanistan",
+            "father": "thai-sativa-varieties"
+        }
+    },
+    "exotic-indica-afghanistan": {
+        "name": "Exotic Indica (Afghanistan)",
+        "breeder": "DJ Short"
+    },
+    "thai-sativa-varieties": {
+        "name": "Thai Sativa Varieties",
+        "breeder": "DJ Short",
+        "parents": {
+            "mother": "purple-thai",
+            "father": "highland-thai"
+        }
+    },
+    "purple-thai": {
+        "name": "Purple Thai",
+        "breeder": "DJ Short"
+    },
+    "highland-thai": {
+        "name": "Highland Thai",
+        "breeder": "DJ Short"
+    },
+    "white-widow": {
+        "name": "White Widow",
+        "thc": "??",
+        "breeder": "Green House Seed Company",
+        "parents": {
+            "mother": "brazilian-sativa-landrace",
+            "father": "indian-indica-kerala"
+        }
+    },
+    "brazilian-sativa-landrace": {
+        "name": "Brazilian Sativa Landrace",
+        "breeder": "Green House Seed Company"
+    },
+    "indian-indica-kerala": {
+        "name": "Indian Indica from Kerala",
+        "breeder": "Green House Seed Company"
+    },
+    "papas-gold": {
+        "name": "Papas Gold",
+        "thc": "??",
+        "cbd": "??",
+        "cbg": "??",
+        "growthTime": 0,
+        "yield": 0,
+        "dominance": "Hybrid",
+        "breeder": "Triptoe Seed Co",
+        "breederOrigin": "New York, USA",
+        "breederWebsite": "https://triptoeseed.co",
+        "flavors": [],
+        "description": "A hybrid cross of Space Papa and Acapulco Gold F3 bred by Triptoe Seed Co.",
+        "productUrl": "https://triptoeseed.co/product/papas-gold/",
+        "parents": {
+            "mother": "space-papa",
+            "father": "acapulco-gold-f3"
+        }
+    },
+    "acapulco-gold-f3": {
+        "name": "Acapulco Gold F3",
+        "thc": "??",
+        "breeder": "Triptoe Seed Co",
+        "parents": {
+            "mother": "acapulco-gold-f2",
+            "father": "acapulco-gold-f2"
+        }
+    },
+    "acapulco-gold-f2": {
+        "name": "Acapulco Gold F2",
+        "thc": "??",
+        "breeder": "Triptoe Seed Co",
+        "parents": {
+            "mother": "acapulco-gold",
+            "father": "acapulco-gold"
+        }
+    },
+    "acapulco-gold": {
+        "name": "Acapulco Gold",
+        "breeder": "MassMedicalStrains",
+        "parents": {
+            "mother": "acapulco-gold-landrace-line-m",
+            "father": "acapulco-gold-landrace-line-f"
+        }
+    },
+    "acapulco-gold-landrace-line-m": {
+        "name": "Acapulco Gold Landrace Line M",
+        "breeder": "MassMedicalStrains"
+    },
+    "acapulco-gold-landrace-line-f": {
+        "name": "Acapulco Gold Landrace Line F",
+        "breeder": "MassMedicalStrains"
+    },
+    "magic-socks": {
+        "name": "Magic Socks",
+        "thc": "??",
+        "cbd": "??",
+        "cbg": "??",
+        "growthTime": 0,
+        "yield": 0,
+        "dominance": "Hybrid",
+        "breeder": "Triptoe Seed Co",
+        "breederOrigin": "New York, USA",
+        "breederWebsite": "https://triptoeseed.co",
+        "flavors": [],
+        "description": "A hybrid cross of Greenlight Express and Kiwi Cheesecake bred by Triptoe Seed Co.",
+        "productUrl": "#product-magic-socks",
+        "parents": {
+            "mother": "greenlight-express",
+            "father": "kiwi-cheesecake"
+        }
+    },
+    "greenlight-express": {
+        "name": "Greenlight Express",
+        "thc": "??",
+        "cbd": "??",
+        "cbg": "??",
+        "growthTime": 0,
+        "yield": "Moderate",
+        "dominance": "Hybrid",
+        "breeder": "Triptoe Seed Co",
+        "breederOrigin": "New York, USA",
+        "breederWebsite": "https://triptoeseed.co",
+        "breederNote": "High internode spacing with moderate yields.",
+        "flavors": ["Candy", "Sweet", "Gas", "Pepper"],
+        "description": "A hybrid cross of Savage Mendo and TK-BX1 x Zelda Runtz bred by Triptoe Seed Co, featuring high internode spacing and a complex candy leaners.",
+        "productUrl": "#product-greenlight-express",
+        "parents": {
+            "mother": "savage-mendo",
+            "father": "tk-bx1-x-zelda-runtz"
+        }
+    },
+    "tk-bx1-x-zelda-runtz": {
+        "name": "TK-BX1 x Zelda Runtz",
+        "thc": "??",
+        "breeder": "Triptoe Seed Co",
+        "parents": {
+            "mother": "tk-bx1",
+            "father": "zelda-runtz"
+        }
+    },
+    "tk-bx1": {
+        "name": "TK-BX1",
+        "breeder": "Top Dawg Genetics",
+        "parents": {
+            "mother": "triangle-kush",
+            "father": "triangle-kush-bx1-male"
+        }
+    },
+    "triangle-kush": {
+        "name": "Triangle Kush",
+        "breeder": "Traditional / Florida"
+    },
+    "triangle-kush-bx1-male": {
+        "name": "Triangle Kush BX1 Male",
+        "breeder": "Top Dawg Genetics"
+    },
+    "zelda-runtz": {
+        "name": "Zelda Runtz",
+        "breeder": "HighRule Genetics",
+        "parents": {
+            "mother": "runtz",
+            "father": "triforce-og"
+        }
+    },
+    "runtz": {
+        "name": "Runtz",
+        "breeder": "Cookie Fam / Ray Bama / Nick Dank"
+    },
+    "triforce-og": {
+        "name": "Triforce OG",
+        "breeder": "HighRule Genetics",
+        "parents": {
+            "mother": "drama",
+            "father": "phone-home"
+        }
+    },
+    "drama": {
+        "name": "Drama",
+        "breeder": "Unknown",
+        "parents": {
+            "mother": "triangle-kush",
+            "father": "ghost-og"
+        }
+    },
+    "ghost-og": {
+        "name": "Ghost OG",
+        "breeder": "OrgnKid"
+    },
+    "phone-home": {
+        "name": "Phone Home",
+        "breeder": "Unknown",
+        "parents": {
+            "mother": "triangle-kush",
+            "father": "wookie-15"
+        }
+    },
+    "wookie-15": {
+        "name": "Wookie #15",
+        "breeder": "Bodhi Seeds",
+        "parents": {
+            "mother": "lavender",
+            "father": "appalachia"
+        }
+    },
+    "lavender": {
+        "name": "Lavender",
+        "breeder": "Soma Seeds"
+    },
+    "appalachia": {
+        "name": "Appalachia",
+        "breeder": "H&L Genetics",
+        "parents": {
+            "mother": "green-crack",
+            "father": "tres-dawg"
+        }
+    },
+    "green-crack": {
+        "name": "Green Crack",
+        "breeder": "Cecil C."
+    },
+    "tres-dawg": {
+        "name": "Tres Dawg",
+        "breeder": "Top Dawg Genetics"
+    },
+    "dilly": {
+        "name": "Dilly",
+        "thc": "??",
+        "cbd": "??",
+        "cbg": "??",
+        "growthTime": 0,
+        "yield": 0,
+        "dominance": "Hybrid",
+        "breeder": "Triptoe Seed Co",
+        "breederOrigin": "New York, USA",
+        "breederWebsite": "https://triptoeseed.co",
+        "flavors": [],
+        "description": "A hybrid cross of Staten Island Super Sour and Wicked Sour bred by Triptoe Seed Co.",
+        "productUrl": "#product-dilly",
+        "parents": {
+            "mother": "staten-island-super-sour",
+            "father": "wicked-sour"
+        }
+    },
+    "staten-island-super-sour": {
+        "name": "Staten Island Super Sour",
+        "thc": "??",
+        "breeder": "Triptoe Seed Co",
+        "parents": {
+            "mother": "sour-stardawg",
+            "father": "sour-bagseed"
+        }
+    },
+    "sour-stardawg": {
+        "name": "Sour Stardawg",
+        "thc": "??",
+        "breeder": "Top Dawg Genetics",
+        "parents": {
+            "mother": "sour-diesel",
+            "father": "stardawg"
+        }
+    },
+    "sour-diesel": {
+        "name": "Sour Diesel",
+        "breeder": "Original Diesel / East Coast"
+    },
+    "sour-bagseed": {
+        "name": "Sour Bagseed",
+        "thc": "??",
+        "breeder": "Unknown",
+        "parents": {
+            "mother": "sour-bagseed-mother",
+            "father": "sour-bagseed-father"
+        }
+    },
+    "sour-bagseed-mother": {
+        "name": "Sour Bagseed Mother",
+        "breeder": "Unknown"
+    },
+    "sour-bagseed-father": {
+        "name": "Sour Bagseed Father",
+        "breeder": "Unknown"
+    },
+    "7-wins": {
+        "name": "7 Wins",
+        "thc": "??",
+        "cbd": "??",
+        "cbg": "??",
+        "growthTime": 0,
+        "yield": 0,
+        "dominance": "Hybrid",
+        "breeder": "Triptoe Seed Co",
+        "breederOrigin": "New York, USA",
+        "breederWebsite": "https://triptoeseed.co",
+        "flavors": [],
+        "description": "A hybrid cross of Pau Hana and Greenlight Express bred by Triptoe Seed Co.",
+        "productUrl": "#product-7-wins",
+        "parents": {
+            "mother": "pau-hana",
+            "father": "greenlight-express"
+        }
+    },
+    "pau-hana": {
+        "name": "Pau Hana",
+        "thc": "??",
+        "breeder": "808 Genetics",
+        "parents": {
+            "mother": "haole-girl-bx",
+            "father": "high-school-sweetheart"
+        }
+    },
+    "haole-girl-bx": {
+        "name": "Haole Girl BX",
+        "thc": "??",
+        "breeder": "808 Genetics",
+        "parents": {
+            "mother": "haole-girl",
+            "father": "haole-boy-x-crippy"
+        }
+    },
+    "haole-girl": {
+        "name": "Haole Girl",
+        "thc": "??",
+        "breeder": "808 Genetics",
+        "parents": {
+            "mother": "wedding-cake",
+            "father": "crippy-x-crippy-x-crippy-kauai-electrics"
+        }
+    },
+    "wedding-cake": {
+        "name": "Wedding Cake",
+        "breeder": "Seed Junky Genetics / JBeezy"
+    },
+    "crippy-x-crippy-x-crippy-kauai-electrics": {
+        "name": "Crippy x (Crippy x (Crippy x Kauai Electrics))",
+        "breeder": "808 Genetics",
+        "parents": {
+            "mother": "crippy",
+            "father": "crippy-x-kauai-electrics"
+        }
+    },
+    "crippy": {
+        "name": "Crippy",
+        "breeder": "Traditional / Heritage"
+    },
+    "crippy-x-kauai-electrics": {
+        "name": "Crippy x Kauai Electrics",
+        "breeder": "808 Genetics",
+        "parents": {
+            "mother": "crippy",
+            "father": "kauai-electrics"
+        }
+    },
+    "kauai-electrics": {
+        "name": "Kauai Electrics",
+        "breeder": "Traditional / Heritage"
+    },
+    "haole-boy-x-crippy": {
+        "name": "Haole Boy x Crippy",
+        "thc": "??",
+        "breeder": "808 Genetics",
+        "parents": {
+            "mother": "haole-boy",
+            "father": "crippy"
+        }
+    },
+    "haole-boy": {
+        "name": "Haole Boy",
+        "breeder": "808 Genetics"
+    },
+    "high-school-sweetheart": {
+        "name": "High School Sweetheart",
+        "thc": "??",
+        "breeder": "Gage Green Group",
+        "parents": {
+            "mother": "cherry-pie-kush",
+            "father": "grateful-breath"
+        }
+    },
+    "cherry-pie-kush": {
+        "name": "Cherry Pie Kush",
+        "breeder": "Powerhouse Genetics / Vinnie"
+    },
+    "grateful-breath": {
+        "name": "Grateful Breath",
+        "breeder": "Gage Green Group"
+    }
+}
