@@ -2,6 +2,7 @@
 Genetic Matrix Display, Made for Triptoe Seed Co &amp; the world
 
 This was made to be shared with everyone and to be open source and built upon by others, hopefully we can build something great together or maybe this will atleast be useful to someone in the future. 
+test out what it looks like currently here https://triptoeseed.co/wp-content/uploads/2026/10/Genemax.html
 
 
 WIP
